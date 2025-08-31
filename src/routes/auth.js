@@ -1,7 +1,7 @@
 const express = require('express');
 const router = express.Router();
 const User = require('../models/User');
-const sendOTP = require('../utils/sendOTP');
+const sendOTP = require('../utils/sendotp');
 const { generateOTP, saveOTP, verifyOTP } = require('../utils/otpUtils');
 const bcrypt = require('bcrypt');
 const { registerUser, loginUser } = require('../controllers/authController');
